@@ -1570,6 +1570,10 @@ export default function Home() {
               <b className="credit-name credit-parsa">{t.nameParsa}</b>
             </span>
             <span className="footer-tagline">{t.footer}</span>
+            <div className="footer-hashtags" aria-label={lang === "fa" ? "هشتگ‌ها" : "Hashtags"}>
+              <span># علم_کاوری</span>
+              <span>#mustafaprize</span>
+            </div>
             <div className="footer-end">
               <span className="footer-copy" dir="ltr">
                 © 2026 CELL STORY
