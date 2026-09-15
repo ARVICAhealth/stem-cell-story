@@ -229,7 +229,8 @@ function vitePluginStorageProxy(): Plugin {
 const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
 
 export default defineConfig({
-  base: "/stem-cell-story/",
+  // Custom domain (stemcellstory.ir) serves from site root — not /<repo-name>/.
+  base: "/",
   plugins,
   resolve: {
     alias: {

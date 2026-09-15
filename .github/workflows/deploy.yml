@@ -39,6 +39,12 @@ jobs:
       - name: Build site for GitHub Pages
         run: pnpm run build:pages
 
+      - name: Ensure CNAME is in publish output
+        run: |
+          if [ ! -f dist/public/CNAME ]; then
+            echo "stemcellstory.ir" > dist/public/CNAME
+          fi
+
       - name: Add SPA fallback for GitHub Pages
         run: cp dist/public/index.html dist/public/404.html
 
